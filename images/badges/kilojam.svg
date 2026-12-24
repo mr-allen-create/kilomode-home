@@ -1,8 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Cone -->
-  <path d="M5.5 20L12 6.5L18.5 20c-4.5 1.5-8.5 1.5-13 0z" />
-  <!-- Pom-pom -->
-  <circle cx="12" cy="4.25" r="2.25" />
-  <!-- Zig-zag pattern -->
-  <path d="M8 15l2 2l2-2l2 2l2-2" />
+
+<svg xmlns="http://w3.org" width="300" height="300" viewBox="0 0 300 300">
+  <!-- Confetti Accents -->
+  <circle cx="65" cy="95" r="5" fill="#FF6B6B" />
+  <circle cx="235" cy="85" r="6" fill="#4D96FF" />
+  <rect x="45" y="160" width="12" height="6" rx="3" transform="rotate(-25 45 160)" fill="#FFD93D" />
+  <rect x="240" y="150" width="12" height="6" rx="3" transform="rotate(30 240 150)" fill="#6BCB77" />
+  <polygon points="80,50 84,58 92,58 86,63 88,71 80,66 72,71 74,63 68,58 76,58" fill="#FFD93D" />
+  <polygon points="215,115 218,121 225,121 220,125 222,131 215,127 208,131 210,125 205,121 212,121" fill="#FF6B6B" />
+
+  <!-- Main Hat Cone (Clipped for clean stripes) -->
+  <defs>
+    <clipPath id="hat-clip">
+      <path d="M150 45 L65 245 Q150 265 235 245 Z" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hat-clip)">
+    <!-- Base Cone Color -->
+    <rect x="60" y="40" width="180" height="230" fill="#FF6B6B" />
+    
+    <!-- Diagonal Festive Stripes -->
+    <polygon points="50,115 250,75 250,105 50,145" fill="#FFD93D" />
+    <polygon points="50,175 250,135 250,165 50,205" fill="#4D96FF" />
+    <polygon points="50,235 250,195 250,225 50,265" fill="#6BCB77" />
+
+    <!-- Polka Dots -->
+    <circle cx="145" cy="80" r="5" fill="#FFFFFF" />
+    <circle cx="125" cy="145" r="6" fill="#FFFFFF" />
+    <circle cx="175" cy="135" r="6" fill="#FFFFFF" />
+    <circle cx="105" cy="205" r="7" fill="#FFFFFF" />
+    <circle cx="155" cy="195" r="7" fill="#FFFFFF" />
+    <circle cx="200" cy="185" r="6" fill="#FFFFFF" />
+  </g>
+
+  <!-- Fluffy Scalloped Bottom Brim -->
+  <g fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2">
+    <circle cx="72" cy="246" r="14" />
+    <circle cx="98" cy="251" r="15" />
+    <circle cx="124" cy="254" r="15" />
+    <circle cx="150" cy="255" r="16" />
+    <circle cx="176" cy="254" r="15" />
+    <circle cx="202" cy="251" r="15" />
+    <circle cx="228" cy="246" r="14" />
+  </g>
+
+  <!-- Fluffy Top Pom-Pom -->
+  <g fill="#FFD93D">
+    <circle cx="150" cy="36" r="18" />
+    <circle cx="138" cy="40" r="12" />
+    <circle cx="162" cy="40" r="12" />
+    <circle cx="150" cy="25" r="12" />
+  </g>
 </svg>
+
