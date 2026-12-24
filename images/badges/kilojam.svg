@@ -1,5 +1,5 @@
 
-<svg xmlns="http://w3.org" width="300" height="300" viewBox="0 0 300 300">
+<svg xmlns="http://w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
   <!-- Confetti Accents -->
   <circle cx="65" cy="95" r="5" fill="#FF6B6B" />
   <circle cx="235" cy="85" r="6" fill="#4D96FF" />
