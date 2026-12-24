@@ -1,24 +1,18 @@
 import { KILOMODE_API_KEY } from '$env/static/private';
-import { error } from '@sveltejs/kit';
+// Import your db helper here, e.g.:
+// import { db } from '$lib/server/db';
 
 /** @type {import('./$types').PageServerLoad} */
-export async function load({ fetch }) {
-  // Replace with your actual API endpoint
-  const response = await fetch('https://mr-allen-create.github.io/kilomode-hom ', {
-    headers: {
-      'Authorization': `Bearer ${oauth_ByUDnjly3EjqBOYiaoPyOUNiLZskEjZmL}`,
-      'Content-Type': 'application/json'
-    }
-  });
+export async function load() {
+  // Pass the API key into db.fetch() and await the result
+  const data = await db.fetch({ apiKey: KILOMODE_API_KEY });
 
-  if (!response.ok) {
-    throw error(response.status, 'Failed to fetch Kilomode user stats');
-  }
-
-  const userStats = await response.json();
+  const userStats = {
+    username: data.username ?? "Xkilo99",
+    milestone: data.milestone ?? "The most Kilomode badges"
+  };
 
   return {
-    // Assumes your API returns { username: "...", milestone: "..." }
     userStats
   };
 }
